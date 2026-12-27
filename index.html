@@ -1,10 +1,9 @@
-<!DOCTYPE html>
+!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Happy Birthday, Sangavi Priya Miss</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
 <meta name="claude:search" content="A birthday greeting page for a computer science teacher. It boots like a program, then shows fireworks, sparkling lettering, code-themed praise, flip cards and a cake with candles to blow out.">
 <style>
 :root{--bg:#0b0820;--card:#17123a;--ink:#f4f0ff;--mut:#aea6d6;--pink:#ff5fa2;--gold:#ffd166;--cyan:#4ee1ff;--green:#6dffa8}
@@ -92,10 +91,6 @@ pre{background:var(--card);border:1px solid #3a2f7a;border-radius:16px;padding:2
 <button id="exec">▶ Run code</button>
 <p id="out" class="mono" style="color:var(--gold);min-height:1.6em" aria-live="polite"></p>
 </section>
-<section>
-<h2>What your classes give us (tap a card)</h2>
-<div class="grid" id="cards"></div>
-</section>
 
 <style>
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
@@ -105,11 +100,9 @@ pre{background:var(--card);border:1px solid #3a2f7a;border-radius:16px;padding:2
 .face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:18px;border-radius:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--card);border:1px solid #3a2f7a;font-size:1.15rem}
 .back{transform:rotateY(180deg);background:linear-gradient(135deg,#ff5fa2,#7b4dff);font-size:1rem;font-weight:500}
 </style>
-<section style="text-align:center">
-<h2>Make a wish 🎂</h2>
-<p>Tap each candle to blow it out.</p>
-<div class="cake" id="cake"><div class="tier t1"></div><div class="tier t2"></div></div>
-<p id="wish" style="color:var(--gold);font-size:1.2rem" aria-live="polite"></p>
+<section>
+<h2>What your classes give us (tap a card)</h2>
+<div class="grid" id="cards"></div>
 </section>
 
 <style>
@@ -121,6 +114,13 @@ pre{background:var(--card);border:1px solid #3a2f7a;border-radius:16px;padding:2
 .candle.out::after{display:none}
 @keyframes flick{to{transform:scale(.88,1.1) rotate(4deg)}}
 </style>
+<section style="text-align:center">
+<h2>Make a wish 🎂</h2>
+<p>Tap each candle to blow it out.</p>
+<div class="cake" id="cake"><div class="tier t1"></div><div class="tier t2"></div></div>
+<p id="wish" style="color:var(--gold);font-size:1.2rem" aria-live="polite"></p>
+</section>
+
 
 
 <style>
