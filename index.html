@@ -101,7 +101,12 @@ pre{background:var(--card);border:1px solid #3a2f7a;border-radius:16px;padding:2
 .face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:18px;border-radius:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--card);border:1px solid #3a2f7a;font-size:1.15rem}
 .back{transform:rotateY(180deg);background:linear-gradient(135deg,#ff5fa2,#7b4dff);font-size:1rem;font-weight:500}
 </style>
-
+<section style="text-align:center">
+<h2>Make a wish 🎂</h2>
+<p>Tap each candle to blow it out.</p>
+<div class="cake" id="cake"><div class="tier t1"></div><div class="tier t2"></div></div>
+<p id="wish" style="color:var(--gold);font-size:1.2rem" aria-live="polite"></p>
+</section>
 
 <style>
 .cake{position:relative;width:260px;height:230px;margin:0 auto 20px}
